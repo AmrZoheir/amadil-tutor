@@ -1,0 +1,10 @@
+{
+  "name": "AMADIL Tutor",
+  "short_name": "AMADIL",
+  "description": "A maths tutor that helps you think.",
+  "start_url": "/student",
+  "display": "standalone",
+  "background_color": "#f7f7f4",
+  "theme_color": "#0f766e",
+  "icons": []
+}

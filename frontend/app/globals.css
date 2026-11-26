@@ -1,0 +1,42 @@
+:root {
+  --bg: #f7f7f4;
+  --ink: #1c1c1a;
+  --muted: #6b6b66;
+  --accent: #0f766e;
+  --card: #ffffff;
+  --line: #e4e4de;
+  --tutor: #eef6f5;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Arabic", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 20px 16px 96px; }
+h1 { font-size: 1.4rem; margin: 0 0 4px; }
+h2 { font-size: 1.05rem; margin: 24px 0 8px; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0; }
+.problem { font-size: 1.25rem; font-weight: 600; }
+.chat { display: flex; flex-direction: column; gap: 8px; }
+.bubble { padding: 10px 14px; border-radius: 14px; max-width: 85%; line-height: 1.45; }
+.bubble.tutor { background: var(--tutor); align-self: flex-start; }
+.bubble.student { background: var(--accent); color: white; align-self: flex-end; }
+.composer { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--line);
+  padding: 10px 16px; }
+.composer form { max-width: 720px; margin: 0 auto; display: flex; gap: 8px; }
+input, textarea { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+button { font: inherit; background: var(--accent); color: white; border: 0; border-radius: 10px; padding: 10px 16px;
+  cursor: pointer; }
+button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.tag { display: inline-block; font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line);
+  border-radius: 999px; padding: 2px 8px; margin-right: 6px; }
+.bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--accent); }
+.nav { display: flex; gap: 12px; margin: 8px 0 16px; }
+a { color: var(--accent); }
+[dir="rtl"] { text-align: right; }
+
+.diagram { display: block; max-width: 100%; height: auto; margin: 8px 0 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: white; }
+.turn-figure { margin: 10px 0 2px; }
+.turn-figure img { display: block; max-width: 100%; height: auto; border-radius: 8px; background: white; }
+.turn-figure figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }

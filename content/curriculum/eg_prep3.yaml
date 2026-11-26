@@ -1,0 +1,37 @@
+# Egyptian national curriculum — Mathematics, Third Preparatory (Grade 9, certificate year), First Term, 2026/27.
+# Lesson list read (OCR) from the ministry's English student book Math_EN_prep3_t1.pdf, contents page.
+# 3-3 "Dilation" was partly garbled by OCR — confirm against the book. Arabic titles still to be added.
+# page: printed page where the lesson starts (book contents page) — used to tag every page with its lesson.
+# Objective ids: eg-prep3-t1-<unit>-<lesson>; lesson refs: p3-t1-<unit>-<lesson>.
+curriculum_version: eg-prep3-math-2026-27
+grade: prep3
+terms:
+  - term: 1
+    units:
+      - unit: 1
+        title: Numbers and Operations on Them
+        lessons:
+          - {ref: p3-t1-1-1, page: 2, objective_id: eg-prep3-t1-1-1, title: Powers of Powers}
+          - {ref: p3-t1-1-2, page: 7, objective_id: eg-prep3-t1-1-2, title: Exponential Equations}
+      - unit: 2
+        title: Algebra
+        lessons:
+          - {ref: p3-t1-2-1, page: 14, objective_id: eg-prep3-t1-2-1, title: Quadratic Function}
+          - {ref: p3-t1-2-2, page: 22, objective_id: eg-prep3-t1-2-2, title: Set of Real Zeros of Polynomial Functions}
+          - {ref: p3-t1-2-3, page: 27, objective_id: eg-prep3-t1-2-3, title: Rational Algebraic Functions}
+          - {ref: p3-t1-2-4, page: 33, objective_id: eg-prep3-t1-2-4, title: Common Domain and Equivalent Rational Algebraic Functions}
+          - {ref: p3-t1-2-5, page: 38, objective_id: eg-prep3-t1-2-5, title: Operations on Rational Algebraic Fractions}
+      - unit: 3
+        title: Geometry
+        lessons:
+          - {ref: p3-t1-3-1, page: 48, objective_id: eg-prep3-t1-3-1, title: Similarity of Polygons}
+          - {ref: p3-t1-3-2, page: 55, objective_id: eg-prep3-t1-3-2, title: Similarity of Triangles}
+          - {ref: p3-t1-3-3, page: 62, objective_id: eg-prep3-t1-3-3, title: Dilation}
+          - {ref: p3-t1-3-4, page: 68, objective_id: eg-prep3-t1-3-4, title: Trigonometric Ratios of an Acute Angle}
+          - {ref: p3-t1-3-5, page: 74, objective_id: eg-prep3-t1-3-5, title: Trigonometric Ratios of Some Special Angles}
+          - {ref: p3-t1-3-6, page: 80, objective_id: eg-prep3-t1-3-6, title: The Relation between the Slopes of Two Parallel and Perpendicular Straight Lines}
+          - {ref: p3-t1-3-7, page: 86, objective_id: eg-prep3-t1-3-7, title: Equation of the Straight Line}
+      - unit: 4
+        title: Statistics
+        lessons:
+          - {ref: p3-t1-4-1, page: 96, objective_id: eg-prep3-t1-4-1, title: Measures of Dispersion}

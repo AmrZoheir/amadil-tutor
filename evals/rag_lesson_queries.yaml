@@ -1,0 +1,28 @@
+# Retrieval check: does an author search land on the right lesson? Run: python evals/run_rag_eval.py
+# Each query lists the lesson refs that count as correct (any edition / language of that lesson).
+queries:
+  # Prep 1
+  - {q: "transversal cuts two parallel lines alternate angles find x", expect: [t1-4-2]}
+  - {q: "central angle of a sector in a pie chart", expect: [t1-3-3]}
+  - {q: "solve the equation 3x + 5 = 20", expect: [t1-2-2]}
+  - {q: "drawing scale map distance real distance", expect: [t1-1-2]}
+  - {q: "sum of interior angles of a polygon", expect: [t1-4-5]}
+  # Prep 2
+  - {q: "Pythagoras theorem hypotenuse right-angled triangle", expect: [p2-t1-3-2]}
+  - {q: "factorize the trinomial x squared plus 5x plus 6", expect: [p2-t1-2-2]}
+  - {q: "difference between two squares factorization", expect: [p2-t1-2-3]}
+  - {q: "intervals open closed half open real numbers", expect: [p2-t1-1-2]}
+  - {q: "median of a triangle meets at one point centroid", expect: [p2-t1-3-4]}
+  - {q: "ascending cumulative frequency curve", expect: [p2-t1-4-1]}
+  - {q: "isosceles triangle base angles equal", expect: [p2-t1-3-5]}
+  # Prep 3
+  - {q: "exponential equation solve 2 to the power x equals 32", expect: [p3-t1-1-2]}
+  - {q: "quadratic function vertex axis of symmetry maximum minimum", expect: [p3-t1-2-1]}
+  - {q: "similar triangles corresponding sides proportional", expect: [p3-t1-3-2]}
+  - {q: "sine cosine tangent of an acute angle in a right triangle", expect: [p3-t1-3-4]}
+  - {q: "slope of perpendicular lines product equals minus one", expect: [p3-t1-3-6]}
+  - {q: "standard deviation measures of dispersion range", expect: [p3-t1-4-1]}
+  # Arabic queries (should hit the Arabic-medium editions)
+  - {q: "نظرية فيثاغورس الوتر المثلث القائم", expect: [p2-t1-3-2]}
+  - {q: "التناسب النسبة", expect: [t1-1-1, t1-1-2]}
+  - {q: "الدالة التربيعية رأس المنحنى محور التماثل", expect: [p3-t1-2-1]}

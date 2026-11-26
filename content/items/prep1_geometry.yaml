@@ -1,0 +1,70 @@
+# PLACEHOLDER items (not teacher-written or reviewed) showing diagram-backed items.
+# Each `diagram` is validated at load time: labelled values must match the geometry, and the value the figure
+# forces for the unknown must equal `answer` — so the figure verifies the answer key.
+curriculum_version: eg-prep1-math-en-2025-26
+unit: "Geometry — parallelism and triangles"
+
+items:
+  - id: ang-001
+    objective_id: eg-prep1-t1-4-2
+    lesson_ref: t1-4-2
+    problem: "In the figure, L1 and L2 are parallel and are cut by a transversal. Find the value of x."
+    variable: x
+    answer: "115"
+    solution_steps:
+      - "The 65° angle at L1 corresponds to the angle above L2 on the right of the transversal, which is also 65°."
+      - "That angle and x lie on a straight line at L2, so they add to 180°."
+      - "x = 180 - 65 = 115"
+    misconceptions:
+      - {answer: "65", code: M-PAR-EQUAL-NOT-SUPP, description: "Assumed the angles are equal instead of supplementary"}
+      - {answer: "25", code: M-PAR-COMPLEMENT, description: "Used 90° instead of 180°"}
+    reasoning_tags: [estimate, plan_and_justify, check]
+    difficulty: 2
+    exam_style: true
+    hints:
+      - "Look at x. Is it an acute angle or an obtuse angle? What does that tell you about its size?"
+      - "Which angle at L2 matches the 65° angle at L1? What makes those two angles equal?"
+      - "Find the angle at L2 that corresponds to the 65° angle. How is it related to x?"
+      - "Angles on a straight line add up to 180°. Use that with the angle next to x."
+    simpler_subproblem: "Two angles sit side by side on a straight line. One is 70°. What is the other?"
+    similar_example:
+      problem: "Parallel lines cut by a transversal: one angle is 50°, find the co-interior angle y"
+      steps: ["Co-interior angles add up to 180°", "y = 180 - 50", "y = 130", "Check: 130 + 50 = 180 ✓"]
+    diagram:
+      type: parallel_transversal
+      angle_top_right: 65
+      labels:
+        - {line: 1, position: top_right, text: "65°"}
+        - {line: 2, position: top_left, text: "x"}
+    review_status: draft
+
+  - id: tri-001
+    objective_id: eg-prep1-t1-4-3
+    lesson_ref: t1-4-3
+    problem: "In triangle ABC, find the value of x."
+    variable: x
+    answer: "60"
+    solution_steps: ["The angles of a triangle add up to 180°", "x = 180 - (50 + 70)", "x = 60"]
+    misconceptions:
+      - {answer: "120", code: M-TRI-SUM-ONLY, description: "Added the two given angles and stopped"}
+      - {answer: "240", code: M-TRI-360, description: "Used 360° as the angle sum"}
+    reasoning_tags: [estimate, check, test_the_limits]
+    difficulty: 1
+    exam_style: true
+    hints:
+      - "Before calculating: is x bigger or smaller than 90°? How can you tell from the picture?"
+      - "What do the three angles of any triangle add up to?"
+      - "First add the two angles you know."
+      - "Now subtract that total from the angle sum of a triangle."
+    simpler_subproblem: "Two angles of a triangle are 90° and 45°. What is the third angle?"
+    similar_example:
+      problem: "Triangle with angles 40° and 75°: find the third angle"
+      steps: ["40 + 75 = 115", "180 - 115 = 65", "The third angle is 65°", "Check: 40 + 75 + 65 = 180 ✓"]
+    diagram:
+      type: triangle
+      vertices: [A, B, C]
+      angles:
+        - {value: 50, label: "50°"}
+        - {value: 70, label: "70°"}
+        - {value: 60, label: "x"}
+    review_status: draft

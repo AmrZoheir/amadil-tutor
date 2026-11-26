@@ -1,0 +1,140 @@
+# Bilingual glossary (English instruction, short Arabic clarification on request — Technical Plan §1 Scope).
+# PLACEHOLDER: wording to be reviewed by an Egyptian maths teacher for the terms used in the ministry books.
+# `en`: child-friendly English definition. `ar_term`: the Arabic term used in Egyptian Arabic-medium books.
+# `ar`: one-line Arabic clarification. `aliases`: other spellings students type (English or Arabic).
+terms:
+  - term: add
+    aliases: [addition, plus, نجمع, جمع]
+    en: "put amounts together to find a total"
+    ar_term: "الجمع"
+    ar: "نضيف الأعداد لبعض عشان نعرف المجموع"
+  - term: subtract
+    aliases: [subtraction, minus, take away, نطرح, طرح]
+    en: "take one amount away from another"
+    ar_term: "الطرح"
+    ar: "ناخد عدد من عدد تاني"
+  - term: multiply
+    aliases: [multiplication, times, product, نضرب, ضرب]
+    en: "add the same number several times; 3 × 4 means 4 + 4 + 4"
+    ar_term: "الضرب"
+    ar: "جمع متكرر لنفس العدد"
+  - term: divide
+    aliases: [division, divided by, quotient, نقسم, قسمة]
+    en: "split into equal parts"
+    ar_term: "القسمة"
+    ar: "نقسّم لأجزاء متساوية"
+  - term: equation
+    aliases: [equations, معادلة]
+    en: "a statement that two things are equal, like 3x + 5 = 20"
+    ar_term: "معادلة"
+    ar: "جملة رياضية فيها علامة يساوي"
+  - term: variable
+    aliases: [unknown, مجهول, متغير]
+    en: "a letter, like x, that stands for a number we don't know yet"
+    ar_term: "المجهول / المتغير"
+    ar: "حرف زي س بيمثل عدد لسه مش عارفينه"
+  - term: solve
+    aliases: [solving, نحل, حل]
+    en: "find the value of the unknown that makes the equation true"
+    ar_term: "حل المعادلة"
+    ar: "نلاقي قيمة المجهول اللي تخلّي المعادلة صحيحة"
+  - term: both sides
+    aliases: [each side, الطرفين]
+    en: "the left side and the right side of the = sign"
+    ar_term: "طرفي المعادلة"
+    ar: "اللي على يمين ويسار علامة يساوي"
+  - term: substitute
+    aliases: [substitution, plug in, التعويض, نعوض]
+    en: "put a number in place of the letter to check or calculate"
+    ar_term: "التعويض"
+    ar: "نحط الرقم مكان الحرف"
+  - term: expression
+    aliases: [algebraic expression, مقدار جبري]
+    en: "numbers and letters joined by operations, with no = sign, like 2x + 3"
+    ar_term: "مقدار جبري"
+    ar: "أعداد وحروف بينها عمليات من غير علامة يساوي"
+  - term: estimate
+    aliases: [estimation, تقدير, تقريبا]
+    en: "a sensible rough guess before you calculate"
+    ar_term: "التقدير"
+    ar: "تخمين قريب قبل الحساب"
+  - term: proportion
+    aliases: [proportional, تناسب]
+    en: "two ratios that are equal, like 1 : 2 = 3 : 6"
+    ar_term: "التناسب"
+    ar: "تساوي نسبتين"
+  - term: ratio
+    aliases: [نسبة]
+    en: "a comparison of two amounts, like 2 : 3"
+    ar_term: "النسبة"
+    ar: "مقارنة بين كميتين"
+  - term: integer
+    aliases: [integers, whole number, الأعداد الصحيحة]
+    en: "a whole number that can be positive, negative or zero, like -3, 0, 7"
+    ar_term: "العدد الصحيح"
+    ar: "أعداد من غير كسور، موجبة أو سالبة أو صفر"
+  - term: rational number
+    aliases: [rational numbers, fraction, الأعداد النسبية, كسر]
+    en: "a number that can be written as a fraction a/b, where b is not 0"
+    ar_term: "العدد النسبي"
+    ar: "عدد ممكن نكتبه على شكل كسر"
+  - term: angle
+    aliases: [angles, زاوية]
+    en: "the amount of turn between two lines that meet at a point, measured in degrees"
+    ar_term: "الزاوية"
+    ar: "الفتحة بين خطين بيتقابلوا في نقطة"
+  - term: acute
+    aliases: [acute angle, حادة]
+    en: "an angle smaller than 90°"
+    ar_term: "زاوية حادة"
+    ar: "أقل من ٩٠ درجة"
+  - term: obtuse
+    aliases: [obtuse angle, منفرجة]
+    en: "an angle bigger than 90° but smaller than 180°"
+    ar_term: "زاوية منفرجة"
+    ar: "أكبر من ٩٠ وأقل من ١٨٠ درجة"
+  - term: parallel
+    aliases: [parallel lines, متوازيان, التوازي]
+    en: "lines that stay the same distance apart and never meet"
+    ar_term: "مستقيمان متوازيان"
+    ar: "خطين عمرهم ما يتقابلوا"
+  - term: transversal
+    aliases: [قاطع]
+    en: "a line that crosses two or more other lines"
+    ar_term: "القاطع"
+    ar: "خط بيقطع خطين أو أكتر"
+  - term: corresponding angles
+    aliases: [corresponding, متناظرة, الزاويتان المتناظرتان]
+    en: "angles in the same position at each crossing; with parallel lines they are equal"
+    ar_term: "زاويتان متناظرتان"
+    ar: "في نفس المكان عند كل تقاطع، ومتساويتين لو الخطين متوازيين"
+  - term: alternate angles
+    aliases: [alternate, متبادلة, الزاويتان المتبادلتان]
+    en: "angles on opposite sides of the transversal, between the lines (a Z shape); equal for parallel lines"
+    ar_term: "زاويتان متبادلتان"
+    ar: "على جهتين مختلفتين من القاطع وبين الخطين (شكل Z)"
+  - term: co-interior angles
+    aliases: [co-interior, interior angles, الداخلتان في جهة واحدة]
+    en: "angles on the same side of the transversal, between the lines (a C shape); they add up to 180°"
+    ar_term: "زاويتان داخلتان في جهة واحدة من القاطع"
+    ar: "مجموعهم ١٨٠ درجة لو الخطين متوازيين"
+  - term: supplementary
+    aliases: [straight line, متكاملتان, على استقامة واحدة]
+    en: "two angles that add up to 180°, like angles next to each other on a straight line"
+    ar_term: "زاويتان متكاملتان"
+    ar: "مجموعهم ١٨٠ درجة"
+  - term: triangle
+    aliases: [مثلث]
+    en: "a shape with three straight sides; its three angles always add up to 180°"
+    ar_term: "المثلث"
+    ar: "شكل له ٣ أضلاع، ومجموع زواياه ١٨٠ درجة"
+  - term: coordinates
+    aliases: [coordinate, ordered pair, الإحداثيات, زوج مرتب]
+    en: "a pair of numbers (x, y) that tells you where a point is on a grid"
+    ar_term: "الإحداثيات"
+    ar: "رقمين بيحددوا مكان النقطة"
+  - term: mean
+    aliases: [average, arithmetic mean, الوسط الحسابي, المتوسط]
+    en: "add all the values, then divide by how many values there are"
+    ar_term: "الوسط الحسابي"
+    ar: "مجموع القيم مقسوم على عددها"

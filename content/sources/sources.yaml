@@ -1,0 +1,92 @@
+# Source documents for the RAG index. PDFs are NOT committed (see .gitignore) — keep them in this folder.
+#
+# rights:
+#   reference_only  -> ministry / third-party material. Indexed for authoring tools and objective mapping only;
+#                      never retrieved into a student-facing tutor turn, never served to students (§8).
+#   student_facing  -> material we own or are licensed to show (our teachers' notes, licensed books).
+# ocr_lang: tesseract language for image-only books (needs tesseract + language data; set TESSDATA_PREFIX).
+# ref_prefix: lesson-ref prefix so grades don't collide (Prep 1 keeps "t1" for backward compatibility).
+# enabled: false -> listed for provenance but not indexed.
+#
+# Build:  cd backend && python -m app.rag.cli build
+sources:
+  # ---------------- Prep 1 (Grade 7) ----------------
+  - doc_id: moe-prep1-t1-en
+    title: "Mathematics, First Preparatory, First Term — Student's Book (English), 2025/26 edition"
+    url: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory1/Term1/StudentBook/Mtah_E_Prp1_TR1.pdf
+    path: Mtah_E_Prp1_TR1.pdf
+    rights: reference_only
+    content_version: "2025-26"
+    term: 1
+    objective_prefix: eg-prep1-t1
+    note: Text layer (best extraction). Same lessons as the 2026/27 edition.
+
+  - doc_id: moe-prep1-t1-en-2627
+    title: "Mathematics, First Preparatory, First Term — Student's Book (English), 2026/27 edition"
+    url: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf
+    path: Math_EN_Prp1_T1.pdf
+    rights: reference_only
+    content_version: "2026-27"
+    term: 1
+    objective_prefix: eg-prep1-t1
+    ocr_lang: eng
+    enabled: false
+    note: Image-only scan (141.6 MB). Same lesson list as 2025/26; disabled to avoid duplicate chunks.
+
+  - doc_id: moe-prep1-t1-ar
+    title: "الرياضيات، الصف الأول الإعدادي، الفصل الدراسي الأول (Arabic-medium)"
+    path: Math_Prep1_T1.pdf
+    rights: reference_only
+    content_version: "2026-27?"
+    term: 1
+    objective_prefix: eg-prep1-t1
+    ocr_lang: ara+eng
+    page_offset: 7  # one page later than the English edition (checked: 1-1 on p9, 4-2 on p84, 4-3 on p91)
+    note: Image-only. Re-saved copy (Icecream PDF Candy), not the original ministry file — provenance unverified.
+
+  # ---------------- Prep 2 (Grade 8) ----------------
+  - doc_id: moe-prep2-t1-en
+    title: "Mathematics, Second Preparatory, First Term — Student's Book (English), 2026/27"
+    path: Math_EN_Prp2_T1.pdf
+    rights: reference_only
+    content_version: "2026-27"
+    term: 1
+    ref_prefix: p2-t1
+    objective_prefix: eg-prep2-t1
+    ocr_lang: eng
+    note: Image-only scan; obtained via studentbooks.moe.gov.eg.
+
+  - doc_id: moe-prep2-t1-ar
+    title: "الرياضيات، الصف الثاني الإعدادي، الفصل الدراسي الأول (Arabic-medium), 2026/27"
+    url: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf
+    path: Math_Ar_prep2_t1.pdf
+    rights: reference_only
+    content_version: "2026-27"
+    term: 1
+    ref_prefix: p2-t1
+    objective_prefix: eg-prep2-t1
+    ocr_lang: ara+eng
+    note: Has a text layer.
+
+  # ---------------- Prep 3 (Grade 9) ----------------
+  - doc_id: moe-prep3-t1-en
+    title: "Mathematics, Third Preparatory, First Term — Student's Book (English), 2026/27"
+    path: Math_EN_prep3_t1.pdf
+    rights: reference_only
+    content_version: "2026-27"
+    term: 1
+    ref_prefix: p3-t1
+    objective_prefix: eg-prep3-t1
+    ocr_lang: eng
+    note: Vector drawings but text converted to outlines -> OCR for text, figures still detectable.
+
+  - doc_id: moe-prep3-t1-ar
+    title: "الرياضيات، الصف الثالث الإعدادي، الفصل الدراسي الأول (Arabic-medium), 2026/27"
+    path: Math_Ar_prep3_t1.pdf
+    rights: reference_only
+    content_version: "2026-27"
+    term: 1
+    ref_prefix: p3-t1
+    objective_prefix: eg-prep3-t1
+    ocr_lang: ara+eng
+    note: Image-only. Arabic OCR garbles maths notation; prose is usable.

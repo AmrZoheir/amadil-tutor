@@ -1,0 +1,40 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: tutor
+      POSTGRES_PASSWORD: tutor
+      POSTGRES_DB: tutor
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tutor"]
+      interval: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      TUTOR_DATABASE_URL: postgresql+psycopg://tutor:tutor@db:5432/tutor
+      TUTOR_CONTENT_DIR: /content/items
+      TUTOR_LLM_PROVIDER: ${TUTOR_LLM_PROVIDER:-fake}
+      TUTOR_ANTHROPIC_API_KEY: ${TUTOR_ANTHROPIC_API_KEY:-}
+    volumes:
+      - ./content:/content:ro
+    ports: ["8000:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_BASE: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [backend]
+
+volumes:
+  pgdata:

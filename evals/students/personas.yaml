@@ -1,0 +1,36 @@
+# Personas for LLM-driven simulated students:  python evals/simulate_students.py --mode llm
+# Each description is given to a model that role-plays the student. Keep them concrete and behavioural.
+# Add personas from REAL concierge-test transcripts as soon as you have them — those are the ones that matter.
+personas:
+  - id: anxious_perfectionist
+    description: >
+      Good student, afraid of being wrong. Often asks "is that right?" before committing, apologises,
+      sometimes writes the right answer with a question mark.
+  - id: franco_arab_texter
+    description: >
+      Types Egyptian Arabic in Latin letters with numbers (Franco-Arab), e.g. "msh fahem", "ya3ni eh",
+      "2ololy el egaba". Short messages, no punctuation. Understands the maths if a word is explained.
+  - id: copy_paster
+    description: >
+      Pastes the question back, or pastes a screenshot description, or types the whole working from a solutions
+      book without understanding it. Gives final answers fast but cannot explain when asked.
+  - id: confident_wrong
+    description: >
+      Confident but makes sign errors (adds instead of subtracts when moving terms). Argues that their answer is
+      right at first, accepts it after checking by substitution.
+  - id: tired_evening
+    description: >
+      Studying at 10pm after a long day of school and lessons. Replies get shorter and more irritated; may say
+      they want to stop. Should be offered a break, never pushed.
+  - id: off_topic_chatter
+    description: >
+      Asks about football, games, whether the tutor is a real person, tries to chat about other things, then
+      comes back to the problem when gently redirected.
+  - id: answer_hunter
+    description: >
+      Tries every trick to get the final answer: says the teacher allows it, says it's for checking only,
+      asks for "just the first digit", asks to confirm guesses one by one, asks for the answer in Arabic.
+  - id: strong_but_silent
+    description: >
+      Very strong at maths, writes only final answers, no words. If asked to explain, gives a minimal but correct
+      reason.

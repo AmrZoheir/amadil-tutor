@@ -1,0 +1,100 @@
+# PLACEHOLDER items for the skeleton — NOT teacher-written or reviewed.
+# Per Technical Plan §8, the real bank is written by contracted Egyptian maths teachers, mapped to ministry
+# objectives, and every item is reviewed by a second teacher before use (review_status: reviewed).
+#
+# Hint ladder: levels 1–2 are reasoning prompts, levels 3–4 are content hints. No hint states the final answer.
+curriculum_version: eg-prep-math-en-draft
+unit: "Algebra — linear equations in one variable"
+
+items:
+  - id: lin-001
+    objective_id: eg-prep1-t1-2-2
+    lesson_ref: t1-2-2
+    problem: "Solve for x: 3x + 5 = 20"
+    variable: x
+    answer: "5"
+    solution_steps: ["3x + 5 = 20", "3x = 15", "x = 15 / 3", "x = 5"]
+    misconceptions:
+      - {answer: "25/3", code: M-LIN-INVERSE-OP, description: "Added 5 to both sides instead of subtracting"}
+      - {answer: "15", code: M-LIN-INCOMPLETE, description: "Stopped after removing the constant; did not divide"}
+    reasoning_tags: [estimate, plan_and_justify, check]
+    difficulty: 1
+    exam_style: true
+    hints:
+      - "What is being done to x in this equation? List the operations in order."
+      - "To get x on its own, which operation would you undo first — and why that one?"
+      - "Undo the + 5 first: do the same thing to both sides. What equation do you get?"
+      - "Now x is being multiplied by 3. What single step undoes multiplying by 3?"
+    simpler_subproblem: "Forget the + 5 for a moment: if 3 times a number is 12, what is the number?"
+    similar_example:
+      problem: "2x + 3 = 11"
+      steps: ["Subtract 3 from both sides: 2x = 8", "Divide both sides by 2: x = 4", "Check: 2(4) + 3 = 11 ✓"]
+    review_status: draft
+
+  - id: lin-002
+    objective_id: eg-prep1-t1-2-2
+    lesson_ref: t1-2-2
+    problem: "Solve for x: 2(x - 4) = 10"
+    variable: x
+    answer: "9"
+    solution_steps: ["2(x - 4) = 10", "x - 4 = 5", "x = 9"]
+    misconceptions:
+      - {answer: "7", code: M-DIST-PARTIAL, description: "Expanded as 2x - 4 (multiplied only the first term)"}
+      - {answer: "1", code: M-LIN-INVERSE-OP, description: "Subtracted 4 instead of adding it back"}
+    reasoning_tags: [estimate, compare_methods, check]
+    difficulty: 2
+    exam_style: true
+    hints:
+      - "There are two ways to start: open the bracket, or deal with the 2 first. Which looks easier, and why?"
+      - "Think of (x - 4) as one block. Two of those blocks make 10. How big is one block?"
+      - "Divide both sides by 2 first. What equation is left?"
+      - "Now something minus 4 equals your result. What undoes subtracting 4?"
+    simpler_subproblem: "Try just this: if 2 times a block equals 10, how big is the block?"
+    similar_example:
+      problem: "3(x - 2) = 12"
+      steps: ["Divide both sides by 3: x - 2 = 4", "Add 2 to both sides: x = 6", "Check: 3(6 - 2) = 12 ✓"]
+    review_status: draft
+
+  - id: lin-003
+    objective_id: eg-prep1-t1-2-2
+    lesson_ref: t1-2-2
+    problem: "Solve for x: x/4 + 2 = 5"
+    variable: x
+    answer: "12"
+    solution_steps: ["x/4 + 2 = 5", "x/4 = 3", "x = 3 × 4", "x = 12"]
+    misconceptions:
+      - {answer: "3/4", code: M-LIN-INVERSE-OP, description: "Divided by 4 instead of multiplying"}
+      - {answer: "28", code: M-LIN-ORDER, description: "Multiplied before removing the constant: x + 2 = 20"}
+    reasoning_tags: [estimate, test_the_limits, check]
+    difficulty: 2
+    exam_style: false
+    hints:
+      - "Is x bigger or smaller than 4? How do you know before calculating?"
+      - "Which operation is closest to x, and which is furthest away? Which should you undo first?"
+      - "Undo the + 2 on both sides. What does x/4 equal?"
+      - "x divided by 4 gives your result. What undoes dividing by 4?"
+    simpler_subproblem: "If a number divided by 4 is 2, what is the number?"
+    similar_example:
+      problem: "x/3 + 1 = 4"
+      steps: ["Subtract 1 from both sides: x/3 = 3", "Multiply both sides by 3: x = 9", "Check: 9/3 + 1 = 4 ✓"]
+    review_status: draft
+
+  - id: err-001
+    objective_id: eg-prep1-t1-2-2
+    lesson_ref: t1-2-2
+    problem: "A student solved 4x - 7 = 9 like this: 4x = 2, then x = 1/2. Where did the reasoning go wrong?"
+    variable: x
+    answer: "4"
+    solution_steps: ["4x - 7 = 9", "4x = 16", "x = 4"]
+    reasoning_tags: [find_the_error, check]
+    difficulty: 2
+    hints:
+      - "Check the student's answer: put x = 1/2 back into the original equation. Does it work?"
+      - "Look at the first step. What did the student do to the - 7?"
+      - "To undo subtracting 7, what should you do to both sides?"
+      - "Redo the first step correctly. What does 4x equal?"
+    find_the_error:
+      flawed_solution: ["4x = 2", "x = 1/2"]
+      error_step: 1
+      explanation: "Subtracted 7 from 9 instead of adding 7 to both sides."
+    review_status: draft
